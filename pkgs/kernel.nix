@@ -68,6 +68,13 @@ in
         SND_SOC_ROCKCHIP = no;
         SND_SOC_AMD_ACP = no;
 
+        # Support the NixOS firewall's packet type and reverse path matches.
+        NETFILTER_XT_MATCH_PKTTYPE = module;
+        IP_NF_IPTABLES = module;
+        IP6_NF_IPTABLES = module;
+        IP_NF_MATCH_RPFILTER = module;
+        IP6_NF_MATCH_RPFILTER = module;
+
         NET_VENDOR_HISILICON = no;
         WLAN_VENDOR_ADMTEK = no;
         WLAN_VENDOR_ATMEL = no;
