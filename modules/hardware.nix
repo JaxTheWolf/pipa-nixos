@@ -29,7 +29,7 @@
         "novatek/nt36532_csot.bin"
         "qcom/a650_sqe.fw"
         "qcom/a650_gmu.bin"
-        "qcom/a650_zap.mbn"
+        "qcom/sm8250/xiaomi/pipa/a650_zap.mbn"
       ];
 
       includeDefaultModules = false;
